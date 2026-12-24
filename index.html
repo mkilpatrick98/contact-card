@@ -10,12 +10,23 @@
 
   <meta
     name="description"
-    content="Michael Kilpatrick — irrigation and turf specialist serving the Austin, Texas area."
+    content="Michael Kilpatrick, Austin, Texas. Industrial Distribution graduate with irrigation and turf product experience, and a home-lab builder."
   >
 
   <meta name="theme-color" content="#07111f">
 
-  <title>Michael Kilpatrick</title>
+  <title>Michael Kilpatrick | Austin, Texas</title>
+
+  <link rel="canonical" href="https://mkilpatrick98.github.io/contact-card/">
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Michael Kilpatrick">
+  <meta property="og:description" content="Michael Kilpatrick, Austin, Texas. Industrial Distribution graduate with irrigation and turf product experience, and a home-lab builder.">
+  <meta property="og:url" content="https://mkilpatrick98.github.io/contact-card/">
+  <meta property="og:image" content="https://mkilpatrick98.github.io/contact-card/preview.jpg">
+  <meta name="twitter:card" content="summary">
 
   <style>
     :root {
@@ -31,7 +42,7 @@
 
       --blue: #2563eb;
       --blue-light: #60a5fa;
-      --green: #16a34a;
+      --green: #15803d;
       --green-light: #4ade80;
 
       --border: rgba(148, 163, 184, 0.22);
@@ -224,34 +235,6 @@
       font-weight: 650;
     }
 
-    .status {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-
-      margin-bottom: 22px;
-      padding: 8px 12px;
-
-      border: 1px solid rgba(74, 222, 128, 0.25);
-      border-radius: 999px;
-
-      background: rgba(22, 163, 74, 0.12);
-      color: #bbf7d0;
-
-      font-size: 13px;
-      font-weight: 650;
-    }
-
-    .status-dot {
-      width: 9px;
-      height: 9px;
-
-      border-radius: 50%;
-
-      background: var(--green-light);
-      box-shadow: 0 0 12px var(--green-light);
-    }
-
     .quick-actions {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -417,27 +400,6 @@
       color: var(--text);
     }
 
-    .service-area {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 8px;
-
-      margin-top: 4px;
-    }
-
-    .service-area span {
-      padding: 8px 11px;
-
-      border: 1px solid var(--border);
-      border-radius: 999px;
-
-      background: rgba(30, 41, 59, 0.72);
-      color: var(--muted);
-
-      font-size: 13px;
-    }
-
     footer {
       padding: 26px 12px 4px;
 
@@ -448,43 +410,20 @@
       line-height: 1.6;
     }
 
-    .secret-gear {
-      display: inline-block;
-
-      margin-top: 10px;
-
-      text-decoration: none;
-      font-size: 17px;
-
-      opacity: 0.28;
-
-      transition:
-        opacity 0.2s ease,
-        transform 0.2s ease;
+    a:focus-visible {
+      outline: 3px solid var(--blue-light);
+      outline-offset: 3px;
     }
 
-    .secret-gear:hover,
-    .secret-gear:focus {
-      opacity: 0.7;
-      transform: rotate(30deg);
-    }
-
-    .secret-gear:active {
-      transform: rotate(60deg) scale(0.92);
-    }
-
-    @media (max-width: 390px) {
-      .quick-actions {
-        grid-template-columns: 1fr;
-      }
-
-      .quick-button span {
-        display: inline;
-        margin-right: 7px;
-      }
-
+    @media (max-width: 340px) {
       .services {
         grid-template-columns: 1fr;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
       }
     }
   </style>
@@ -500,6 +439,8 @@
       <div class="profile-wrap">
         <img
           class="profile-photo"
+          width="116"
+          height="116"
           src="profile.jpg"
           alt="Michael Kilpatrick"
         >
@@ -510,9 +451,9 @@
         <h1>Michael Kilpatrick</h1>
 
         <p class="headline">
-          Irrigation • Turf
+          Industrial Distribution
           <br>
-          B.S. Industrial Distribution
+          Irrigation &amp; turf products • Technology
         </p>
 
         <p class="location">
@@ -523,18 +464,13 @@
           Always learning. Always building.
         </p>
 
-        <div class="status">
-          <span class="status-dot"></span>
-          Currently accepting service requests
-        </div>
-
         <div class="quick-actions">
 
           <a
             class="quick-button"
             href="tel:+15126570139"
           >
-            <span>📞</span>
+            <span aria-hidden="true">📞</span>
             Call
           </a>
 
@@ -542,7 +478,7 @@
             class="quick-button"
             href="sms:+15126570139"
           >
-            <span>💬</span>
+            <span aria-hidden="true">💬</span>
             Text
           </a>
 
@@ -550,7 +486,7 @@
             class="quick-button"
             href="mailto:mkilpatrick98@gmail.com"
           >
-            <span>✉️</span>
+            <span aria-hidden="true">✉️</span>
             Email
           </a>
 
@@ -566,17 +502,12 @@
           </a>
 
           <a
-            class="main-button"
-            href="mailto:mkilpatrick98@gmail.com?subject=Service%20Request&body=Hi%20Michael%2C%0A%0AMy%20name%20is%3A%0AMy%20location%20is%3A%0AThe%20issue%20I%20need%20help%20with%20is%3A%0A%0APreferred%20contact%20method%3A%0A%0AThanks!"
-          >
-            📝 Request Service
-          </a>
-
-          <a
             class="main-button secondary"
-            href="#services"
+            href="https://github.com/mkilpatrick98"
+            target="_blank"
+            rel="noopener noreferrer"
           >
-            🔧 View Services
+            💻 Projects on GitHub
           </a>
 
         </div>
@@ -585,58 +516,42 @@
 
     </main>
 
-    <section
-      class="section"
-      id="services"
-    >
+    <section class="section">
 
-      <h2>How I Can Help</h2>
-
-      <p class="section-intro">
-        Practical support for irrigation troubleshooting,
-        valve locating, turf questions, and outdoor systems.
-      </p>
+      <h2>What I Know</h2>
 
       <div class="services">
 
         <div class="service">
-          <span class="service-icon">📡</span>
+          <span class="service-icon" aria-hidden="true">💧</span>
 
-          <strong>Valve Locating</strong>
+          <strong>Irrigation Products</strong>
 
-          <small>
-            Locating buried irrigation valves and tracing field wiring.
-          </small>
+          <small>Controllers, valves, solenoids, wiring, and how they work together.</small>
         </div>
 
         <div class="service">
-          <span class="service-icon">🔧</span>
+          <span class="service-icon" aria-hidden="true">🌱</span>
 
-          <strong>System Diagnostics</strong>
+          <strong>Turf &amp; Landscape</strong>
 
-          <small>
-            Helping identify controller, solenoid, wiring, and zone issues.
-          </small>
+          <small>Turf and landscape product knowledge.</small>
         </div>
 
         <div class="service">
-          <span class="service-icon">💧</span>
+          <span class="service-icon" aria-hidden="true">📦</span>
 
-          <strong>Controller & Zone Support</strong>
+          <strong>Distribution</strong>
 
-          <small>
-            Troubleshooting sprinkler operation, programming, and performance.
-          </small>
+          <small>Technical, operational, and customer-focused background.</small>
         </div>
 
         <div class="service">
-          <span class="service-icon">🌱</span>
+          <span class="service-icon" aria-hidden="true">🖥️</span>
 
-          <strong>Turf Support</strong>
+          <strong>Technology</strong>
 
-          <small>
-            Product knowledge and practical lawn-care guidance.
-          </small>
+          <small>Networking, self-hosting, electronics, and NFC.</small>
         </div>
 
       </div>
@@ -650,7 +565,7 @@
       <ul class="about-list">
 
         <li>
-          <span>🎓</span>
+          <span aria-hidden="true">🎓</span>
 
           <div>
             <strong>B.S. Industrial Distribution</strong>
@@ -660,18 +575,18 @@
         </li>
 
         <li>
-          <span>💦</span>
+          <span aria-hidden="true">💦</span>
 
           <div>
-            <strong>Irrigation and turf experience</strong>
+            <strong>Irrigation and turf background</strong>
             <br>
             Familiar with controllers, valves, wiring,
-            field diagnostics, and landscape products.
+            and landscape products.
           </div>
         </li>
 
         <li>
-          <span>🖥️</span>
+          <span aria-hidden="true">🖥️</span>
 
           <div>
             <strong>Home-lab enthusiast</strong>
@@ -685,42 +600,9 @@
 
     </section>
 
-    <section class="section">
-
-      <h2>Service Area</h2>
-
-      <p class="section-intro">
-        Serving Austin and nearby communities.
-      </p>
-
-      <div class="service-area">
-        <span>Austin</span>
-        <span>Round Rock</span>
-        <span>Pflugerville</span>
-        <span>Hutto</span>
-        <span>Taylor</span>
-        <span>Georgetown</span>
-        <span>Kyle</span>
-        <span>Buda</span>
-      </div>
-
-    </section>
-
     <footer>
       © 2026 Michael Kilpatrick
 
-      <br>
-
-      <a
-        class="secret-gear"
-        href="https://github.com/mkilpatrick98"
-        target="_blank"
-        rel="noopener noreferrer"
-        title="Developer projects"
-        aria-label="Michael Kilpatrick on GitHub"
-      >
-        ⚙️
-      </a>
     </footer>
 
   </div>
