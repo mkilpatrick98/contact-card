@@ -346,6 +346,24 @@
       white-space: nowrap;
     }
 
+    .about-title {
+      margin: 0 0 10px;
+
+      font-size: 20px;
+      letter-spacing: -0.02em;
+    }
+
+    .about-text {
+      margin: 0;
+
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .about-text + .about-text {
+      margin-top: 12px;
+    }
+
     .jump {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -557,6 +575,22 @@
 
     </main>
 
+    <section class="section">
+
+      <h2 class="about-title">About Me</h2>
+
+      <p class="about-text">
+        I’m a Texas A&amp;M Industrial Distribution graduate working in irrigation
+        and turf supply, with experience in purchasing, technical sales, and branch operations.
+      </p>
+
+      <p class="about-text">
+        Outside of work I run my own home server and build small tech projects.
+        I like figuring out how systems work and finding practical ways to improve them.
+      </p>
+
+    </section>
+
     <header class="layer" id="professional">
       <h2>Professional</h2>
       <p>Distribution, purchasing and technical sales.</p>
@@ -616,6 +650,7 @@
         <span>Vendor coordination</span>
         <span>Technical sales</span>
         <span>Inventory</span>
+        <span>Order and invoice matching</span>
         <span>ERP systems</span>
         <span>Irrigation products</span>
         <span>Turf products</span>
@@ -640,20 +675,51 @@
         </li>
 
         <li>
-          <span aria-hidden="true">🏅</span>
-
-          <div>
-            <strong>Eagle Scout</strong>
-          </div>
-        </li>
-
-        <li>
           <span aria-hidden="true">🗣️</span>
 
           <div>
             <strong>Basic Spanish</strong>
             <br>
             Certified, and used with customers at work.
+          </div>
+        </li>
+
+      </ul>
+
+    </section>
+
+    <section class="section">
+
+      <h3>Leadership</h3>
+
+      <ul class="about-list">
+
+        <li>
+          <span aria-hidden="true">🏊</span>
+
+          <div>
+            <strong>Pool Manager and Head Guard</strong>
+            <br>
+            Moved up from lifeguard to leading pool staff.
+          </div>
+        </li>
+
+        <li>
+          <span aria-hidden="true">🤝</span>
+
+          <div>
+            <strong>Distinguished Member</strong>
+            <small>2018–2022</small>
+            <br>
+            Professional Association of Industrial Distribution, Texas A&amp;M.
+          </div>
+        </li>
+
+        <li>
+          <span aria-hidden="true">🏅</span>
+
+          <div>
+            <strong>Eagle Scout</strong>
           </div>
         </li>
 
@@ -683,7 +749,8 @@
             <strong>Home server</strong>
             <br>
             A Linux server for my photos and music, with network-wide ad blocking,
-            private remote access, and nightly backups I’ve tested by restoring files.
+            private remote access, and nightly backups. When a drive disconnected,
+            I got it running again and checked restored files against the originals.
           </div>
         </li>
 
@@ -703,7 +770,8 @@
           <div>
             <strong>Private AI testing</strong>
             <br>
-            Running and benchmarking AI models on my own hardware.
+            Running AI models on my own hardware and measuring their speed,
+            math, and logic.
           </div>
         </li>
 
